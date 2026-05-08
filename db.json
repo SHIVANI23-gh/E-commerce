@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": "1778224272116",
+      "username": "SHIVANI",
+      "email": "shivani@gmail.com",
+      "password": "$2b$10$.8j19Z/V/T04xWyED3msE./JBdkt2oR3BbfteTq9HXpq4p7SYJOdG",
+      "role": "admin",
+      "createdAt": "2026-05-08T07:11:12.119Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Wireless Noise-Cancelling Headphones",
+      "description": "Premium over-ear headphones with active noise cancellation, 30-hour battery life, and hi-res audio support.",
+      "price": 79.99,
+      "category": "Electronics",
+      "image": "🎧",
+      "stock": 25,
+      "createdAt": "2026-05-01T10:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "name": "Leather Laptop Backpack",
+      "description": "Handcrafted genuine leather backpack with padded laptop compartment, multiple pockets, and water-resistant lining.",
+      "price": 129.99,
+      "category": "Accessories",
+      "image": "🎒",
+      "stock": 15,
+      "createdAt": "2026-05-01T10:01:00.000Z"
+    },
+    {
+      "id": "p3",
+      "name": "Smart Fitness Watch",
+      "description": "Advanced fitness tracker with heart rate monitor, GPS, sleep tracking, and 7-day battery life.",
+      "price": 199.99,
+      "category": "Electronics",
+      "image": "⌚",
+      "stock": 30,
+      "createdAt": "2026-05-01T10:02:00.000Z"
+    },
+    {
+      "id": "p4",
+      "name": "Organic Coffee Beans — Premium Blend",
+      "description": "Single-origin Arabica beans from Colombian highlands. Medium roast with rich chocolate and caramel notes.",
+      "price": 24.99,
+      "category": "Food & Drinks",
+      "image": "☕",
+      "stock": 50,
+      "createdAt": "2026-05-01T10:03:00.000Z"
+    },
+    {
+      "id": "p5",
+      "name": "Minimalist Desk Lamp",
+      "description": "Elegant LED desk lamp with adjustable brightness, color temperature control, and wireless charging base.",
+      "price": 59.99,
+      "category": "Home & Office",
+      "image": "💡",
+      "stock": 20,
+      "createdAt": "2026-05-01T10:04:00.000Z"
+    },
+    {
+      "id": "p6",
+      "name": "Classic Running Shoes",
+      "description": "Lightweight performance running shoes with responsive cushioning and breathable mesh upper.",
+      "price": 89.99,
+      "category": "Sports",
+      "image": "👟",
+      "stock": 35,
+      "createdAt": "2026-05-01T10:05:00.000Z"
+    },
+    {
+      "id": "p7",
+      "name": "Portable Bluetooth Speaker",
+      "description": "Waterproof portable speaker with 360° sound, 20-hour playtime, and built-in microphone.",
+      "price": 49.99,
+      "category": "Electronics",
+      "image": "🔊",
+      "stock": 40,
+      "createdAt": "2026-05-01T10:06:00.000Z"
+    },
+    {
+      "id": "p8",
+      "name": "Stainless Steel Water Bottle",
+      "description": "Double-wall vacuum insulated bottle. Keeps drinks cold 24hrs or hot 12hrs. BPA-free, 750ml capacity.",
+      "price": 34.99,
+      "category": "Accessories",
+      "image": "🍶",
+      "stock": 60,
+      "createdAt": "2026-05-01T10:07:00.000Z"
+    }
+  ],
+  "orders": []
+}
